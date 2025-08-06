@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>customer-service</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="customer-service.css">
+</head>
+<body>
+        <nav>
+        <a href="index.html"><img src="./assets/Dero's_brand.png" alt="" width="70"></a> 
+   
+    <div class="nav-country">
+        <img src="./assets/location_icon.png" height="20" alt="">
+        <div>
+            <p>Deliver to</p>
+            <h1>United kingdom</h1>
+        </div>
+    </div>
+    <div class="nav-search">
+        <div class="nav-search-gategory">
+            <p>ALL</p>
+            <img src="./assets/dropdown_icon.png" height="12" alt="">
+        </div>
+        <input type="text" class="nav-search-input" placeholder="Search">
+        <img src="./assets/search_icon.png" class="nav-search-icon" alt="">
+    </div>
+    <div class="nav-language">
+        <img src="./assets/us_flag.png" width="25px" alt="">
+        <p>EN</p>
+        <img src="./assets/dropdown_icon.png" width="8px" alt="">
+    </div>
+    <div class="nav-text">
+        <p><a href="/signin.html">Hello, Sign in</a></p>
+        <h1>Account & Lists <img src="./assets/dropdown_icon.png" width="8px" alt=""></h1>
+    </div>
+    
+    <a href="signin.html" class="mobile-user-icon" style="display: none;">
+
+        <img src="./assets/user.png" alt="">
+    </a>
+    <a href="cart.html" class="nav-cart">
+    <img src="./assets/cart_icon.png" width="35px" alt="">
+     <h4>Cart</h4>
+     </a>
+     </nav>
+     
+     <div class="nav-buttom">
+                <div class="nav-all" onclick="toggleMenu()">
+  <img src="./assets/menu_icon.png" width="25px" alt="">
+  <p>ALL</p>
+</div>
+         <p><a href="Todaydeals.html">Deals</a></p>
+         <p><a href="customer-service.html"> Service</a></p>
+         <p> <a href="registry.html">Registry</a></p>
+         <p> <a href="gifts.cards.html">Gift Cards</a></p>
+         <p><a href="sell.html">Sell</a></p>
+     </div>
+
+  <main class="main-content">
+    <h1>Welcome to Dero's Brand Services</h1>
+    <p class="subtext">Find answers to your questions, manage orders, returns, and more.</p>
+
+    <section class="quick-help">
+      <div class="help-card">
+        <img src="./assets/order.jpg" alt="Your Orders">
+        <h3>Your Orders</h3>
+        <p>Track, cancel, or return an order.</p>
+      </div>
+      <div class="help-card">
+        <img src="./assets/Returns_ &_Refunds.jpg" alt="Returns">
+        <h3>Returns & Refunds</h3>
+        <p>Return items or check refund status.</p>
+      </div>
+      <div class="help-card">
+        <img src="./assets/Account_Settings.jpg" alt="Password Help" >
+        <h3>Account Settings</h3>
+        <p>Change email, password, or personal info.</p>
+      </div>
+      <div class="help-card">
+        <img src="./assets/Shipping" alt="Shipping Help">
+        <h3>Shipping & Delivery</h3>
+        <p>Track deliveries or view shipping options.</p>
+      </div>
+    </section>
+
+   
+    <section class="help-topics">
+      <h2>Browse Help Topics</h2>
+      <div class="topics-grid">
+        <div class="topic">
+          <h4>Payments</h4>
+          <ul>
+            <li>Manage payment methods</li>
+            <li>Payment declined</li>
+            <li>Gift card balance</li>
+          </ul>
+        </div>
+        <div class="topic">
+          <h4>Prime</h4>
+          <ul>
+            <li>Join Prime</li>
+            <li>Benefits and features</li>
+            <li>Cancel Prime membership</li>
+          </ul>
+        </div>
+        <div class="topic">
+          <h4>Digital Services</h4>
+          <ul>
+            <li> Music</li>
+            <li>Kindle Support</li>
+            <li>Appstore & Alexa</li>
+          </ul>
+        </div>
+        <div class="topic">
+          <h4>Security & Privacy</h4>
+          <ul>
+            <li>2-Step Verification</li>
+            <li>Account security tips</li>
+            <li>Report fraud</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="contact-box">
+      <h2>Need More Help?</h2>
+      <p>Contact us through phone or chat for additional assistance.</p>
+      <a href="#" class="contact-btn">Contact Us</a>
+    </section>
+  </main>
+  </main>
+
+
+  <div class="side-menu" id="sideMenu">
+  <div class="side-header">
+    <h3>Hello, Sign in</h3>
+  </div>
+  <ul class="menu-list">
+    <li><strong>Trending</strong></li>
+    <li>Best Sellers</li>
+    <li>New Releases</li>
+    <li>Movers and Shakers</li>
+    <hr />
+    <li><strong>Digital Content & Devices</strong></li>
+    <li>Echo & Alexa</li>
+    <li>Fire TV</li>
+    <li>Kindle E-Readers</li>
+    <li>Audible Audiobooks</li>
+    <hr />
+    <li><strong>Shop by Category</strong></li>
+    <li>Mobiles</li>
+    <li>Computers</li>
+    <li>Books</li>
+    <li>Fashion</li>
+  </ul>
+</div>
+
+
+<div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+    <footer>
+        <img src="./assets/Dero's_brand.png" width="90" alt="">
+        <p class="footer-copyright">@ 2023-2025, Dero's Brand.com, Inc. or its affiliates</p>
+
+     </footer>
+
+          <script>
+  function toggleMenu() {
+    document.getElementById("sideMenu").classList.toggle("open");
+    document.getElementById("overlay").classList.toggle("show");
+  }
+</script>
+</body>
+</html>

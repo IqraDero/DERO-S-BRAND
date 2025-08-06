@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="todaydeals.css">
+</head>
+<body>
+     <nav>
+       <a href="index.html"><img src="./assets/Dero's_brand.png" alt="" width="70"></a> 
+   
+    <div class="nav-country">
+        <img src="./assets/location_icon.png" height="20" alt="">
+        <div>
+            <p>Deliver to</p>
+            <h1>United kingdom</h1>
+        </div>
+    </div>
+    <div class="nav-search">
+        <div class="nav-search-gategory">
+            <p>ALL</p>
+            <img src="./assets/dropdown_icon.png" height="12" alt="">
+        </div>
+        <input type="text" class="nav-search-input" placeholder="Search ">
+        <img src="./assets/search_icon.png" class="nav-search-icon" alt="">
+    </div>
+    <div class="nav-language">
+        <img src="./assets/us_flag.png" width="25px" alt="">
+        <p>EN</p>
+        <img src="./assets/dropdown_icon.png" width="8px" alt="">
+    </div>
+    <div class="nav-text">
+        <p>Hello, Sign in</p>
+        <h1>Account & Lists <img src="./assets/dropdown_icon.png" width="8px" alt=""></h1>
+    </div>
+   
+    <a href="cart.html" class="nav-cart">
+    <img src="./assets/cart_icon.png" width="35px" alt="">
+     <h4>Cart</h4>
+     </a>
+     </nav>
+      <div class="nav-buttom">
+                <div class="nav-all" onclick="toggleMenu()">
+                 <img src="./assets/menu_icon.png" width="25px" alt="">
+                  <p>ALL</p>
+                   </div>
+         <p><a href="Todaydeals.html"> Deals</a></p>
+         <p><a href="customer-service.html"> Service</a></p>
+         <p> <a href="registry.html">Registry</a></p>
+         <p> <a href="gifts.cards.html">Gift Cards</a></p>
+         <p><a href="sell.html">Sell</a></p>
+     </div>
+
+     <section class="banner">
+    <h1>Today's Deals</h1>
+    <p>Great savings, limited-time offers. Updated daily!</p>
+  </section>
+
+
+  <section class="deals-section">
+    <div class="deal-card">
+      <img src="./assets/smartphones.jpg" alt="Smartphone">
+      <div class="deal-info">
+        <p class="deal-title">Smartphone </p>
+        <p class="deal-price"><span class="deal-discount">30% OFF</span> $299</p>
+      </div>
+    </div>
+
+    <div class="deal-card">
+      <img src="./assets/Wireless_Headphones.jpg" alt="Headphones">
+      <div class="deal-info">
+        <p class="deal-title">Wireless Headphones</p>
+        <p class="deal-price"><span class="deal-discount">50% OFF</span> $49</p>
+      </div>
+    </div>
+
+    <div class="deal-card">
+      <img src="./assets/Laptop_Pro_15.jpg" alt="Laptop">
+      <div class="deal-info">
+        <p class="deal-title">Laptop Pro 15"</p>
+        <p class="deal-price"><span class="deal-discount">25% OFF</span> $899</p>
+      </div>
+    </div>
+
+    <div class="deal-card">
+      <img src="./assets/Running_Shoes.jpg" alt="Shoes" >
+      <div class="deal-info">
+        <p class="deal-title">Running Shoes</p>
+        <p class="deal-price"><span class="deal-discount">40% OFF</span> $59</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="side-menu" id="sideMenu">
+  <div class="side-header">
+    <h3>Hello, Sign in</h3>
+  </div>
+  <ul class="menu-list">
+    <li><strong>Trending</strong></li>
+    <li>Best Sellers</li>
+    <li>New Releases</li>
+    <li>Movers and Shakers</li>
+    <hr />
+    <li><strong>Digital Content & Devices</strong></li>
+    <li>Echo & Alexa</li>
+    <li>Fire TV</li>
+    <li>Kindle E-Readers</li>
+    <li>Audible Audiobooks</li>
+    <hr />
+    <li><strong>Shop by Category</strong></li>
+    <li>Mobiles</li>
+    <li>Computers</li>
+    <li>Books</li>
+    <li>Fashion</li>
+  </ul>
+</div>
+
+<div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <footer>
+          <img src="./assets/Dero's_brand.png" width="90" alt="">
+         <p class="footer-copyright">@ 2023-2025, Dero's Brand.com, Inc. or its affiliates</p>
+
+     </footer>
+
+          <script>
+  function toggleMenu() {
+    document.getElementById("sideMenu").classList.toggle("open");
+    document.getElementById("overlay").classList.toggle("show");
+  }
+</script>
+</body>
+</html>

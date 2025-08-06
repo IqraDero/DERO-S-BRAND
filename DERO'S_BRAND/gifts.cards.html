@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Cards</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gift.cards.css">
+</head>
+<body>
+      <nav>
+        <a href="index.html"><img src="./assets/Dero's_brand.png" alt="" width="70"></a> 
+   
+    <div class="nav-country">
+        <img src="./assets/location_icon.png" height="20" alt="">
+        <div>
+            <p>Deliver to</p>
+            <h1>United kingdom</h1>
+        </div>
+    </div>
+    <div class="nav-search">
+        <div class="nav-search-gategory">
+            <p>ALL</p>
+            <img src="./assets/dropdown_icon.png" height="12" alt="">
+        </div>
+        <input type="text" class="nav-search-input" placeholder="Search ">
+        <img src="./assets/search_icon.png" class="nav-search-icon" alt="">
+    </div>
+    <div class="nav-language">
+        <img src="./assets/us_flag.png" width="25px" alt="">
+        <p>EN</p>
+        <img src="./assets/dropdown_icon.png" width="8px" alt="">
+    </div>
+    <div class="nav-text">
+        <p><a href="/signin.html">Hello, Sign in</a></p>
+        <h1>Account & Lists <img src="./assets/dropdown_icon.png" width="8px" alt=""></h1>
+    </div>
+  
+    <a href="signin.html" class="mobile-user-icon" style="display: none;">
+
+        <img src="./assets/user.png" alt="">
+    </a>
+    <a href="cart.html" class="nav-cart">
+    <img src="./assets/cart_icon.png" width="35px" alt="">
+     <h4>Cart</h4>
+     </a>
+     </nav>
+     
+     <div class="nav-buttom">
+               <div class="nav-all" onclick="toggleMenu()">
+              <img src="./assets/menu_icon.png" width="25px" alt="">
+               <p>ALL</p>
+                 </div>
+         <p><a href="Todaydeals.html"> Deals</a></p>
+         <p><a href="customer-service.html"> Service</a></p>
+         <p> <a href="registry.html">Registry</a></p>
+         <p> <a href="gifts.cards.html">Gift Cards</a></p>
+         <p><a href="sell.html">Sell</a></p>
+     </div>
+
+     <main class="main-content">
+    <h1> Gift Cards</h1>
+    <p class="subtext">Gift happiness to your friends and loved ones. Shop eGift Cards, physical gift cards, and more.</p>
+
+    <!-- Card Categories -->
+    <section class="gift-card-options">
+      <div class="card-box">
+        <img src="./assets/eCard_Mobile.jpg" alt="eGift Card">
+        <h3>eGift Cards</h3>
+        <p>Send a gift instantly via email.</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+      <div class="card-box">
+        <img src="./assets/Physical Gift Cards.jpg" alt="Physical Card">
+        <h3>Physical Gift Cards</h3>
+        <p>Delivered in a box or greeting card.</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+      <div class="card-box">
+        <img src="./assets/Custom-Gift-Cards.jpg" alt="Custom Card">
+        <h3>Custom Gift Cards</h3>
+        <p>Add your photo and message.</p>
+        <a href="#" class="btn">Create Yours</a>
+      </div>
+    </section>
+
+    <!-- Occasions -->
+    <section class="occasions-section">
+      <h2>Gift Cards by Occasion</h2>
+      <div class="occasion-grid">
+        <div class="occasion-box">
+          <img src="./assets/Birthday.jpg" alt="Birthday">
+          <p>Birthday</p>
+        </div>
+        <div class="occasion-box">
+          <img src="./assets/Thank You.jpg" alt="Thank You">
+          <p>Thank You</p>
+        </div>
+        <div class="occasion-box">
+          <img src="./assets/Wedding.jpeg" alt="Wedding">
+          <p>Wedding</p>
+        </div>
+        <div class="occasion-box">
+          <img src="./assets/Graduation.jpg" alt="Graduation">
+          <p>Graduation</p>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="balance-check">
+      <h2>Check Your Gift Card Balance</h2>
+      <input type="text" placeholder="Enter card number" class="balance-input">
+      <button class="btn">Check Balance</button>
+    </section>
+  </main>
+
+  
+  <div class="side-menu" id="sideMenu">
+  <div class="side-header">
+    <h3>Hello, Sign in</h3>
+  </div>
+  <ul class="menu-list">
+    <li><strong>Trending</strong></li>
+    <li>Best Sellers</li>
+    <li>New Releases</li>
+    <li>Movers and Shakers</li>
+    <hr />
+    <li><strong>Digital Content & Devices</strong></li>
+    <li>Echo & Alexa</li>
+    <li>Fire TV</li>
+    <li>Kindle E-Readers</li>
+    <li>Audible Audiobooks</li>
+    <hr />
+    <li><strong>Shop by Category</strong></li>
+    <li>Mobiles</li>
+    <li>Computers</li>
+    <li>Books</li>
+    <li>Fashion</li>
+  </ul>
+</div>
+
+
+     <footer>
+          <img src="./assets/Dero's_brand.png" width="90" alt="">
+       <p class="footer-copyright">@ 2023-2025, Dero's Brand.com, Inc. or its affiliates</p>
+
+     </footer>
+
+            <script>
+  function toggleMenu() {
+    document.getElementById("sideMenu").classList.toggle("open");
+    document.getElementById("overlay").classList.toggle("show");
+  }
+  </script>
+</body>
+</html>

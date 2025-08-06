@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sell.css">
+</head>
+<body>
+
+    <nav>
+      <a href="index.html"><img src="./assets/Dero's_brand.png" alt="" width="70"></a> 
+   
+    <div class="nav-country">
+        <img src="./assets/location_icon.png" height="20" alt="">
+        <div>
+            <p>Deliver to</p>
+            <h1>United kingdom</h1>
+        </div>
+    </div>
+    <div class="nav-search">
+        <div class="nav-search-gategory">
+            <p>ALL</p>
+            <img src="./assets/dropdown_icon.png" height="12" alt="">
+        </div>
+        <input type="text" class="nav-search-input" placeholder="Search ">
+        <img src="./assets/search_icon.png" class="nav-search-icon" alt="">
+    </div>
+    <div class="nav-language">
+        <img src="./assets/us_flag.png" width="25px" alt="">
+        <p>EN</p>
+        <img src="./assets/dropdown_icon.png" width="8px" alt="">
+    </div>
+    <div class="nav-text">
+        <p><a href="/signin.html">Hello, Sign in</a></p>
+        <h1>Account & Lists <img src="./assets/dropdown_icon.png" width="8px" alt=""></h1>
+    </div>
+   
+    <a href="signin.html" class="mobile-user-icon" style="display: none;">
+
+        <img src="./assets/user.png" alt="">
+    </a>
+    <a href="cart.html" class="nav-cart">
+    <img src="./assets/cart_icon.png" width="35px" alt="">
+     <h4>Cart</h4>
+     </a>
+     </nav>
+     
+     <div class="nav-buttom">
+       <div class="nav-all" onclick="toggleMenu()">
+  <img src="./assets/menu_icon.png" width="25px" alt="">
+  <p>ALL</p>
+</div>
+
+         <p><a href="Todaydeals.html"> Deals</a></p>
+         <p><a href="customer-service.html"> Service</a></p>
+         <p> <a href="registry.html">Registry</a></p>
+         <p> <a href="gifts.cards.html">Gift Cards</a></p>
+         <p><a href="sell.html">Sell</a></p>
+     </div>
+
+
+
+    <section class="hero-banner">
+    <div class="hero-content">
+      <h1>Start Selling on Dero's Brand Today</h1>
+      <p>Reach millions of customers and grow your business with Dero's Brand marketplace.</p>
+      <a href="signup.html" class="btn">Sign Up to Sell</a>
+    </div>
+    <img src="./assets/sell_banner.jpeg" alt="Sell Banner" class="hero-img">
+  </section>
+
+  
+  <section class="features">
+    <h2>Why Sell on Dero's Brand?</h2>
+    <div class="feature-grid">
+      <div class="feature-box">
+        <img src="./assets/Millions-of-Customers.jpg" alt="Customers">
+        <h4>Millions of Customers</h4>
+        <p>Tap into Dero's Brand massive customer base worldwide.</p>
+      </div>
+      <div class="feature-box">
+        <img src="./assets/Shipping-custom.jpg" alt="Shipping">
+        <h4>Easy Fulfillment</h4>
+        <p>Use Fulfillment by Dero's Brand for fast, reliable delivery.</p>
+      </div>
+      <div class="feature-box">
+        <img src="./assets/Seller-Support.jpg" alt="Support">
+        <h4>Seller Support</h4>
+        <p>Access 24/7 support and helpful tools to grow your business.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans Section -->
+  <section class="plans">
+    <h2>Choose the Right Selling Plan</h2>
+    <div class="plan-box">
+      <h3>Individual Plan</h3>
+      <p>Pay $0.99 per item sold. Best for low-volume sellers.</p>
+    </div>
+    <div class="plan-box">
+      <h3>Professional Plan</h3>
+      <p>Flat $39.99/month. Access advanced selling tools and reports.</p>
+    </div>
+    <a href="#" class="btn">Compare Plans</a>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <h2>Join Thousands of Successful Dero's Brand Sellers</h2>
+    <p>Whether you're a small shop or a global brand, Dero's brand helps you grow.</p>
+    
+ 
+  </section>
+
+  
+    <div class="side-menu" id="sideMenu">
+  <div class="side-header">
+    <h3>Hello, Sign in</h3>
+  </div>
+  <ul class="menu-list">
+    <li><strong>Trending</strong></li>
+    <li>Best Sellers</li>
+    <li>New Releases</li>
+    <li>Movers and Shakers</li>
+    <hr />
+    <li><strong>Digital Content & Devices</strong></li>
+    <li>Echo & Alexa</li>
+    <li>Fire TV</li>
+    <li>Kindle E-Readers</li>
+    <li>Audible Audiobooks</li>
+    <hr />
+    <li><strong>Shop by Category</strong></li>
+    <li>Mobiles</li>
+    <li>Computers</li>
+    <li>Books</li>
+    <li>Fashion</li>
+  </ul>
+</div>
+
+
+<div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+  <footer>
+          <img src="./assets/Dero's_brand.png" width="90" alt="">
+        <p class="footer-copyright">@ 2023-2025, Dero's Brand.com, Inc. or its affiliates</p>
+
+     </footer>
+
+     <script src="script1.js"></script>
+
+     <script>
+  function toggleMenu() {
+    document.getElementById("sideMenu").classList.toggle("open");
+    document.getElementById("overlay").classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>
